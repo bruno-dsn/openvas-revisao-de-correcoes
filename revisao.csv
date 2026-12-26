@@ -1,0 +1,5 @@
+ativo,item,observacao,antes,depois,escopo_igual,teste_funcional
+VM-01,A01,Pacote desatualizado,presente,ausente,sim,ok
+VM-01,A02,Componente sem suporte,presente,presente,sim,ok
+VM-02,A01,Pacote desatualizado,presente,ausente,nao,ok
+VM-03,A03,Atualização pendente,presente,ausente,sim,pendente
